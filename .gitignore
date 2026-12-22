@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local documents (never commit source data)
+dane/
+
+# Node / frontend
+node_modules/
+dist/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
